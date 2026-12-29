@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<epm xmlns="http://eprints.org/ep2/data/2.0">
+  <epmid>nirantara_curation</epmid><version>0.2.1</version><controller>EPMC</controller>
+  <creators><item><name><family>Saputra</family><given>Dwi Fajar</given></name><id>dwifajar@upnvj.ac.id</id></item><item><name><family>Team</family><given>Difoss Development</given></name><id>halo@setiadifoss.org</id></item></creators>
+  <title>NIRANTARA — Digital Curation &amp; Information Lifecycle Management</title>
+  <description>Read-only advisory collection assessment and lifecycle monitoring for archived EPrints deposits. Metadata and duplicate indicators, optional operator-supplied usage evidence, conservative retention appraisal candidates, imported reviewer register, admin/editor web review history, next-review scheduling and CSV export. No automatic deletion, record modification or schema changes. Development preview. Developed by the Difoss Development Team. Lead developer: Dwi Fajar Saputra (dwifajar@upnvj.ac.id). Support: halo@setiadifoss.org. Subscribe: https://youtube.com/@difoss.</description>
+  <requirements>EPrints 3.4.7 with Bazaar ingredient enabled for local EPM installation; administrator installation; editor access enabled per archive and configurable. Validate in test archive.</requirements>
+  <home_page>https://holding.setiadifoss.org</home_page>
+</epm>

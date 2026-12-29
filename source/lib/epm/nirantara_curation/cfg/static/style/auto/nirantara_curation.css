@@ -1,0 +1,31 @@
+.nirantara{--ni-ink:#243745;--ni-accent:#285a66;--ni-line:#d8e2e4;color:var(--ni-ink);font-family:system-ui,Arial,sans-serif;line-height:1.55;background:#fff;padding:clamp(16px,3vw,34px);border:1px solid var(--ni-line);border-radius:12px;box-sizing:border-box}
+.nirantara h2{font-size:clamp(22px,2.5vw,32px);line-height:1.2;margin:0 0 12px;color:#183942}.nirantara h3{font-size:19px;margin:28px 0 10px;color:#183942}
+.nirantara p{margin:8px 0 14px}.nirantara-meta{color:#536873;font-size:14px}
+.nirantara-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin:20px 0}
+.nirantara-card{display:flex;flex-direction:column;gap:7px;padding:16px;border:1px solid #d7e1e3;border-top:4px solid #497889;background:#f7faf9;border-radius:8px;text-decoration:none!important;color:#203c47!important;min-width:0}
+.nirantara-card:hover,.nirantara-card:focus{background:#e7f0ee;outline:2px solid #537e87}.nirantara-card strong{font-size:32px;line-height:1.1}.nirantara-card small{color:#536873}.nirantara-review{border-top-color:#ad6955}.nirantara-retention{border-top-color:#a88542}.nirantara-monitor{border-top-color:#557d91}.nirantara-unknown{border-top-color:#858c91}.nirantara-routine{border-top-color:#4d8877}
+.nirantara-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--ni-line);border-radius:7px;margin-bottom:14px}
+.nirantara-table{border-collapse:collapse;width:100%;font-size:14px;table-layout:auto}.nirantara-table th{background:#eaf0f0;color:#1c3c45;text-align:left}.nirantara-table td,.nirantara-table th{padding:11px 13px;border-bottom:1px solid #dce5e6;vertical-align:top;min-width:92px;overflow-wrap:anywhere}.nirantara-table td:nth-child(2){min-width:180px}.nirantara-table tbody tr:nth-child(even){background:#f7f9f9}
+.nirantara-nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:14px 0}.nirantara a{color:#245866}.nirantara-export{background:#285a66;color:#fff!important;padding:10px 14px;border-radius:6px;text-decoration:none!important}.nirantara-warning{border-left:4px solid #a85d42;background:#fff1ec;padding:14px}
+.nirantara-credit{margin-top:35px;border-top:1px solid var(--ni-line);padding-top:16px;color:#546970;font-size:13px;display:flex;flex-wrap:wrap;gap:10px 18px}.nirantara-credit p{flex-basis:100%;margin:0}
+
+
+/* Review editor, scoped to the plugin. */
+.nirantara .nirantara-review-form {
+  display:grid; gap:.65rem; max-width:48rem; padding:1.25rem;
+  margin:1.5rem 0; border:1px solid #d6e0e0; border-radius:8px;
+  background:#f7faf9;
+}
+.nirantara .nirantara-review-form label {font-weight:600; margin-top:.35rem}
+.nirantara .nirantara-review-form select,
+.nirantara .nirantara-review-form textarea,
+.nirantara .nirantara-review-form input[type=date] {
+  font:inherit; box-sizing:border-box; width:100%; padding:.65rem;
+  border:1px solid #82999c; border-radius:4px; background:#fff; color:#18373b;
+}
+.nirantara .nirantara-review-form button {justify-self:start;cursor:pointer;font:inherit;border:0}
+.nirantara .nirantara-review-form textarea {resize:vertical}
+
+.nirantara .nirantara-lookup {display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:.75rem 0 1rem}
+.nirantara .nirantara-lookup input[type=text] {font:inherit;width:9rem;padding:.55rem;border:1px solid #82999c;border-radius:4px}
+.nirantara .nirantara-lookup button {font:inherit;cursor:pointer;border:0}

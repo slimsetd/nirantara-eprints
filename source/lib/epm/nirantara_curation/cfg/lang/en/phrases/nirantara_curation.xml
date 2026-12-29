@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE phrases SYSTEM "entities.dtd">
+<epp:phrases xmlns:epp="http://eprints.org/ep3/phrase" xmlns="http://www.w3.org/1999/xhtml">
+  <epp:phrase id="Plugin/Screen/Nirantara:title">NIRANTARA — Digital Curation &amp; Information Lifecycle Management</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Nirantara:description">Assess collection quality, lifecycle and retention appraisal candidates; record curation reviews and history and export CSV.</epp:phrase>
+  <epp:phrase id="Plugin/Screen/Nirantara:action:save_review:title">Save curation review</epp:phrase>
+</epp:phrases>
