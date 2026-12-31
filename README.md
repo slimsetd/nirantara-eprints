@@ -33,7 +33,7 @@ NIRANTARA helps repository staff examine collection quality, monitor the lifecyc
 | Unique cloners (14 days) | Not measured |
 | Repository views (14 days) | Not measured |
 
-Release asset counts updated: 2026-12-30 09:39 UTC
+Release asset counts updated: 2026-12-31 09:40 UTC
 Traffic last measured: Not measured.
 
 Counts are cumulative download events for explicitly uploaded assets in all currently published releases (including previews), not unique users, installations or repositories. The ZIP count covers uploaded ZIP assets; GitHub-generated source archives and git clones are not included in that count. Traffic is a separate rolling 14-day measure requiring owner access, and is not added to downloads. If traffic cannot be retrieved, the previous value and its observation time are retained.
